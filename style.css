@@ -1,0 +1,36 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+.navbar{
+    background-color: green;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    padding: 16px 32px;
+    align-items: center;
+}
+.nav-link{
+      list-style: none;
+      display: flex;
+      gap: 30px;     
+}
+.logo{
+    font-size: 25px;
+    font-weight: bold;
+}
+a{
+    font-size: 16px;
+    text-decoration: none;
+    color: white;
+}
+button{
+    cursor: pointer;
+    padding: 8px 16px;
+    border: none;
+}
+button:hover{
+    background-color: wheat;
+}
